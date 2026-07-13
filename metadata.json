@@ -1,0 +1,8 @@
+{
+  "name": "AI Travel Planner",
+  "description": "A comprehensive full-stack travel planning application powered by Google Gemini, generating personalized itineraries, budget breakdowns, travel tips, and safety guidelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

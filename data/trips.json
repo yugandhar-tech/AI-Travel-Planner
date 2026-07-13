@@ -1,0 +1,390 @@
+[
+  {
+    "userId": "z5jd9ghwi",
+    "destination": "kurnool, india",
+    "country": "india",
+    "city": "kurnool",
+    "startDate": "2026-07-15",
+    "endDate": "2026-07-24",
+    "numberOfTravelers": 1,
+    "budget": "Moderate",
+    "tripType": "Solo",
+    "accommodationPreference": "Hotel",
+    "transportationPreference": "Flight",
+    "interests": [
+      "Adventure",
+      "Nature",
+      "Food",
+      "Historical Places",
+      "Nightlife"
+    ],
+    "additionalNotes": "",
+    "generatedPlan": {
+      "tripSummary": "Welcome to your custom 10-day travel blueprint for kurnool, india! This plan has been thoughtfully curated for a solo trip traveling with 1 guest(s). Over the next several days, you'll uncover the famous highlights of kurnool, dine at legendary local establishments, and discover secret corners that most tourists miss. Note: Running in high-fidelity offline fallback mode.",
+      "bestTimeToVisit": "The spring months of April-May and early autumn months of September-October are considered the gold standard seasons for traveling here, boasting beautiful temperatures and optimal daylight hours.",
+      "weatherInformation": {
+        "climateType": "Temperate Maritime / Transitional",
+        "expectedConditions": "Generally pleasant and clear, with cool gentle breezes in the early morning and late evenings.",
+        "averageTemp": "14°C - 21°C",
+        "packingWeatherTip": "A mix of light layers is ideal. Be sure to carry a wind-resistant jacket or compact umbrella for sudden breezes."
+      },
+      "dailySchedule": [
+        {
+          "dayNumber": 1,
+          "title": "Arrival & Orientation in kurnool",
+          "morning": {
+            "title": "Arrival, Check-in & Coffee",
+            "description": "Check into your accommodation, unpack, refresh, and head out to a cozy neighborhood cafe for your first local brew.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Orientation Walk Around Old Quarters",
+            "description": "Take a relaxed walking tour of the main central plazas and landmarks to orient yourself with the city layout.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Welcome Dinner at a Traditional Tavern",
+            "description": "Savor your first dinner tasting authentic regional specialties and enjoying the local hospitality.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": "Deep-Dive into Arts, History & Culture",
+          "morning": {
+            "title": "Primary Historical Monument & Gardens",
+            "description": "Beat the lines and visit the famous landmark: Historical Museum of kurnool. Enjoy the lovely gardens.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Art Gallery & Specialty Boutique Shopping",
+            "description": "Browse local handicraft workshops, designer boutique shops, and a famous art gallery or exhibition.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Modern Sunset Dinner & Rooftop Drinks",
+            "description": "Dine at Horizon Panoramic Restaurant to enjoy incredible regional gourmet fusion options with a great view.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 3,
+          "title": "Off-the-Beaten-Path & Secret Highlights",
+          "morning": {
+            "title": "Early Visit to Scenic Outdoors",
+            "description": "Take a peaceful morning stroll in kurnool Central Plaza & Gardens to see local flora.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Discovering Secluded Neighborhoods & Gems",
+            "description": "Head out to discover The Hidden Alleyway Courtyard and local street-art hubs.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Casual Food Tour & Street Food Markets",
+            "description": "Wander through a vibrant local street food market or food hall, sampling diverse bite-sized delicacies.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 4,
+          "title": "Day 4: Custom Neighborhood Trails",
+          "morning": {
+            "title": "Vibrant Neighborhood Market Exploration",
+            "description": "Visit a bustling local flea market or vegetable market where locals shop daily. Sample some fresh fruit.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Scenic Day Trip or Outskirts Nature Walk",
+            "description": "Travel slightly outside the dense city center to visit a nearby panoramic viewpoint or serene nature reserve.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Cozy Farewell Dining & Local Music Bar",
+            "description": "Celebrate your last night in town with a delicious meal at a candle-lit local tavern, listening to live music.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 5,
+          "title": "Day 5: Custom Neighborhood Trails",
+          "morning": {
+            "title": "Vibrant Neighborhood Market Exploration",
+            "description": "Visit a bustling local flea market or vegetable market where locals shop daily. Sample some fresh fruit.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Scenic Day Trip or Outskirts Nature Walk",
+            "description": "Travel slightly outside the dense city center to visit a nearby panoramic viewpoint or serene nature reserve.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Cozy Farewell Dining & Local Music Bar",
+            "description": "Celebrate your last night in town with a delicious meal at a candle-lit local tavern, listening to live music.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 6,
+          "title": "Day 6: Custom Neighborhood Trails",
+          "morning": {
+            "title": "Vibrant Neighborhood Market Exploration",
+            "description": "Visit a bustling local flea market or vegetable market where locals shop daily. Sample some fresh fruit.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Scenic Day Trip or Outskirts Nature Walk",
+            "description": "Travel slightly outside the dense city center to visit a nearby panoramic viewpoint or serene nature reserve.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Cozy Farewell Dining & Local Music Bar",
+            "description": "Celebrate your last night in town with a delicious meal at a candle-lit local tavern, listening to live music.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 7,
+          "title": "Day 7: Custom Neighborhood Trails",
+          "morning": {
+            "title": "Vibrant Neighborhood Market Exploration",
+            "description": "Visit a bustling local flea market or vegetable market where locals shop daily. Sample some fresh fruit.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Scenic Day Trip or Outskirts Nature Walk",
+            "description": "Travel slightly outside the dense city center to visit a nearby panoramic viewpoint or serene nature reserve.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Cozy Farewell Dining & Local Music Bar",
+            "description": "Celebrate your last night in town with a delicious meal at a candle-lit local tavern, listening to live music.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 8,
+          "title": "Day 8: Custom Neighborhood Trails",
+          "morning": {
+            "title": "Vibrant Neighborhood Market Exploration",
+            "description": "Visit a bustling local flea market or vegetable market where locals shop daily. Sample some fresh fruit.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Scenic Day Trip or Outskirts Nature Walk",
+            "description": "Travel slightly outside the dense city center to visit a nearby panoramic viewpoint or serene nature reserve.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Cozy Farewell Dining & Local Music Bar",
+            "description": "Celebrate your last night in town with a delicious meal at a candle-lit local tavern, listening to live music.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 9,
+          "title": "Day 9: Custom Neighborhood Trails",
+          "morning": {
+            "title": "Vibrant Neighborhood Market Exploration",
+            "description": "Visit a bustling local flea market or vegetable market where locals shop daily. Sample some fresh fruit.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Scenic Day Trip or Outskirts Nature Walk",
+            "description": "Travel slightly outside the dense city center to visit a nearby panoramic viewpoint or serene nature reserve.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Cozy Farewell Dining & Local Music Bar",
+            "description": "Celebrate your last night in town with a delicious meal at a candle-lit local tavern, listening to live music.",
+            "estimatedCost": "$25 - $50"
+          }
+        },
+        {
+          "dayNumber": 10,
+          "title": "Day 10: Custom Neighborhood Trails",
+          "morning": {
+            "title": "Vibrant Neighborhood Market Exploration",
+            "description": "Visit a bustling local flea market or vegetable market where locals shop daily. Sample some fresh fruit.",
+            "estimatedCost": "$15 - $25"
+          },
+          "afternoon": {
+            "title": "Scenic Day Trip or Outskirts Nature Walk",
+            "description": "Travel slightly outside the dense city center to visit a nearby panoramic viewpoint or serene nature reserve.",
+            "estimatedCost": "$15 - $35"
+          },
+          "evening": {
+            "title": "Cozy Farewell Dining & Local Music Bar",
+            "description": "Celebrate your last night in town with a delicious meal at a candle-lit local tavern, listening to live music.",
+            "estimatedCost": "$25 - $50"
+          }
+        }
+      ],
+      "touristAttractions": [
+        {
+          "name": "Historical Museum of kurnool",
+          "description": "A spectacular treasure trove of exhibits documenting the rich history and cultural evolution of kurnool.",
+          "bestTime": "Morning",
+          "googleMapsSearch": "Museum of kurnool"
+        },
+        {
+          "name": "kurnool Central Plaza & Gardens",
+          "description": "A beautifully manicured public park featuring water fountains, local botanical varieties, and walking paths.",
+          "bestTime": "Afternoon",
+          "googleMapsSearch": "kurnool Central Park"
+        },
+        {
+          "name": "kurnool Panoramic Lookout Point",
+          "description": "A stunning elevated vantage point offering sweeping 360-degree views of the entire city skyline.",
+          "bestTime": "Sunset/Evening",
+          "googleMapsSearch": "kurnool Viewpoint"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "The Old Town Tavern",
+          "cuisine": "Local Traditional",
+          "description": "Voted top choice for regional comfort food in a cozy historic setting.",
+          "recommendedDish": "Signature kurnool Stew",
+          "googleMapsSearch": "Old Town Tavern kurnool"
+        },
+        {
+          "name": "Horizon Panoramic Restaurant",
+          "cuisine": "Modern Fusion",
+          "description": "Enjoy chef-crafted gourmet plates with a breathtaking sunset view.",
+          "recommendedDish": "Seasonal Tasting Platter",
+          "googleMapsSearch": "Horizon View Restaurant kurnool"
+        }
+      ],
+      "localFood": [
+        {
+          "name": "Traditional Roasted Specialty of kurnool",
+          "description": "A tender, slow-cooked delicacy seasoned with local herbs and served with rustic bread."
+        },
+        {
+          "name": "Artisanal Pastries & Tea",
+          "description": "Delightful regional desserts paired with hand-brewed local herbal teas."
+        }
+      ],
+      "hotelRecommendations": [
+        {
+          "name": "The Grand kurnool Plaza",
+          "class": "Mid-range",
+          "description": "Comfortable and spacious rooms located within short walking distance of major sights.",
+          "amenities": [
+            "Free Wi-Fi",
+            "Daily Breakfast",
+            "Air Conditioning"
+          ],
+          "estimatedRate": "$140/night"
+        },
+        {
+          "name": "Riverside Boutique Inn",
+          "class": "Boutique",
+          "description": "A charming historic property decorated with local artwork and overlooking beautiful waters.",
+          "amenities": [
+            "Complimentary Tea",
+            "Bicycle Rental",
+            "Concierge Service"
+          ],
+          "estimatedRate": "$180/night"
+        }
+      ],
+      "transportationSuggestions": [
+        {
+          "type": "Public Subway & Light Rail Network",
+          "description": "Extremely reliable, frequent, and cost-effective. Passes can be purchased at any terminal."
+        },
+        {
+          "type": "Walking",
+          "description": "The single best way to absorb local street art, architecture, and secret pocket cafes."
+        },
+        {
+          "type": "Rideshare Apps",
+          "description": "Very safe and widely available for seamless point-to-point transit after late-night dinners."
+        }
+      ],
+      "estimatedBudget": {
+        "accommodationCost": "$450",
+        "foodCost": "$300",
+        "activitiesCost": "$150",
+        "transportationCost": "$60",
+        "miscellaneousCost": "$80",
+        "totalCost": "$1040"
+      },
+      "packingChecklist": [
+        {
+          "category": "Essential Documents",
+          "items": [
+            "Printed and offline digital copies of your passport",
+            "Digital accommodation reservation PDFs",
+            "Universal power plug converter"
+          ]
+        },
+        {
+          "category": "Apparel & Comfort",
+          "items": [
+            "Extremely comfortable high-traction walking shoes",
+            "Light layered jackets for breezy evenings",
+            "A pair of sunglasses and small sunblock"
+          ]
+        }
+      ],
+      "travelTips": [
+        "Carry a small amount of local physical coins for public restrooms and small local vendors.",
+        "Download an offline map application of the city before landing.",
+        "Most museums offer discounted or completely free entry on the first Sunday afternoon of each month."
+      ],
+      "safetyGuidelines": [
+        "Keep all passports and high-value physical cards secured in your hotel safe or an inner zip-pocket.",
+        "Avoid unregistered and unmetered street taxis; always use official taxi ranks or certified mobile applications."
+      ],
+      "emergencyContacts": {
+        "police": "112 / 911",
+        "ambulance": "112 / 999",
+        "notes": "Save your hotel's telephone number and direct cross-street address to your phone's home screen."
+      },
+      "localCustoms": [
+        "Saying hello in the local language when entering small retail spaces is considered basic polite etiquette.",
+        "Always check the bill; tipping is typically rounded up to the nearest clean number rather than a strict high percentage."
+      ],
+      "moneySavingTips": [
+        "Avoid eating at restaurants immediately adjacent to world-famous attractions; walk 3-4 blocks away to find half-price meals.",
+        "Buy a multi-day city travel card rather than individual single-use transit tickets."
+      ],
+      "alternativeIndoorActivities": [
+        "Explore the historic covered markets and indoor food courts.",
+        "Take an indoor artisanal chocolate-making or baking workshop.",
+        "Browse the beautiful ancient volumes at the grand public library."
+      ],
+      "hiddenGems": [
+        {
+          "name": "The Hidden Alleyway Courtyard",
+          "description": "A quiet, vine-draped secret cobblestone courtyard housing independent bookshops and cafes."
+        },
+        {
+          "name": "Local Artisans Workshop",
+          "description": "An open studio where local craftsmen preserve centuries-old glassblowing and weaving techniques."
+        }
+      ],
+      "nearbyAttractions": [
+        {
+          "name": "Sylvan Lakes & Forest Trail",
+          "distance": "18 km away",
+          "description": "A pristine natural reserve perfect for an easy afternoon hiking trip or scenic picnic."
+        },
+        {
+          "name": "Ancient Royal Village Ruins",
+          "distance": "30 km away",
+          "description": "Breathtaking medieval ruins and well-preserved castle ramparts dating back over 600 years."
+        }
+      ],
+      "isFallback": true
+    },
+    "id": "3siwfoylr",
+    "isFavorite": false,
+    "viewedAt": "2026-07-13T19:04:17.481Z",
+    "createdAt": "2026-07-13T19:02:18.145Z",
+    "updatedAt": "2026-07-13T19:02:18.145Z"
+  }
+]

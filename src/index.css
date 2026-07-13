@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-spin-slow: spin 12s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 1.5s infinite;
+}
+
+/* Custom Print Styles for gorgeous offline PDF printout */
+@media print {
+  nav, footer, .print\:hidden {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 12pt !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .bg-slate-50, .bg-indigo-50\/40, .bg-indigo-50 {
+    background-color: #f8fafc !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .border, .border-slate-200\/60, .border-slate-100 {
+    border-color: #e2e8f0 !important;
+  }
+  /* Keep daily itineraries on single pages if possible */
+  h2, h3, .grid {
+    page-break-inside: avoid;
+  }
+}
